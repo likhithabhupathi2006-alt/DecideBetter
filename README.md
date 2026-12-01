@@ -161,7 +161,3 @@ Emails print in the server console until you add SMTP settings (see `.env.exampl
 1. **MongoDB Atlas:** create a free cluster, a database user, and allow network access.
 2. **Render (API):** root `server`, build `npm install`, start `npm start`. Set `NODE_ENV=production`, `MONGO_URI`, `JWT_SECRET`, `CLIENT_URL` (your Vercel URL), SMTP variables, and optionally `REDIS_URL`. Run `npm run seed:admin` once from the Render shell.
 3. **Vercel (client):** root `client`, framework Vite. In `client/vercel.json` replace `YOUR-API.onrender.com` with your Render host. The rewrite proxies `/api` so the cookie is first-party, which also works in browsers that block third-party cookies. Leave `VITE_API_URL` unset.
-
-## Docs
-
-Presentation slides: `docs/` (add the PDF before submission).
