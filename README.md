@@ -8,17 +8,15 @@ A decision journal that turns "what should I do?" into a record you can learn fr
 
 | Member | Contributions |
 | --- | --- |
-| _Name 1_ | _e.g. auth, roles, admin dashboard, deployment_ |
-| _Name 2_ | _e.g. decisions API, analytics, caching, tests_ |
+| _Name 1_ | _Likhitha Bhupathi_ |
+| _Name 2_ | _Palak Srivastava_ |
 
 ## Live links and demo accounts
 
 | | |
 | --- | --- |
-| Frontend | _https://your-app.vercel.app_ |
-| Backend | _https://your-api.onrender.com/api/health_ |
-| Admin demo | _admin@example.com / (password)_ |
-| User demo | _user@example.com / (password)_ |
+| Frontend | _https://decide-better-iota.vercel.app/_ |
+| Backend | _https://decidebetter.onrender.com/api/health_ |
 
 ## Tech stack
 
